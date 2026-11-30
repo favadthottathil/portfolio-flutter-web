@@ -5,7 +5,7 @@ const List<ExperienceEntry> experienceEntries = [
     title: 'Flutter Developer (Freelance)',
     company: '@ Navarasami',
     date: 'Aug 2026 - Nov 2026',
-    location: 'India',
+    location: 'Bengaluru, India',
     bullets: [
       'Built 2 Flutter apps for a home-services client, one for customers and one for service advisers; released 15 Nov 2026.',
       'Customer app: service booking, quotations, complaint tracking, Razorpay payments and notifications.',
@@ -36,7 +36,6 @@ const List<ExperienceEntry> experienceEntries = [
     title: 'Trainee Flutter Developer',
     company: '@ Brototype',
     date: 'Nov 2022 - Oct 2023',
-    location: 'Calicut, Kerala',
     bullets: [
       'One year of training and internship building Android and iOS apps with Flutter and Dart.',
     ],

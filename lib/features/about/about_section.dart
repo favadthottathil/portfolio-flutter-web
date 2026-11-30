@@ -10,8 +10,8 @@ class AboutSection extends StatelessWidget {
   const AboutSection({super.key});
 
   static const _paragraphs = [
-    'I did not start in software. I trained in land surveying at Government ITI, Areekode, '
-        'then moved into code — a year of training and internship at Brototype in Calicut, '
+    'I did not start in software. I trained in land surveying at Government ITI, '
+        'then moved into code — a year of training and internship at Brototype, '
         'building Android and iOS apps with Flutter and Dart, turned that into a career. I now '
         'have nearly 3 years of experience building and releasing apps.',
     'From March 2024 to August 2026 at Promilo I worked on production mobile apps that real '
@@ -20,7 +20,7 @@ class AboutSection extends StatelessWidget {
         'payments, release engineering. I care most about the parts that '
         'are invisible when they work — session handling that does not drop users, architecture '
         'that survives the next feature, tests that catch the regression before QA does.',
-    'I am based in Bengaluru, originally from the Malabar region of Kerala, and I work in '
+    'I am based in Bengaluru and I work in '
         'Malayalam and English. Most recently I built a two-app home-services platform as a '
         'freelancer, released on 15 Nov 2026, and I also publish open-source Flutter tooling and '
         'AI-powered apps with Google Gemini. I am pursuing a BCA (Online) at Yenepoya and am '
@@ -76,7 +76,6 @@ class AboutSection extends StatelessWidget {
                     runSpacing: 16,
                     children: const [
                       _Fact(label: 'Based in', value: 'Bengaluru, India'),
-                      _Fact(label: 'From', value: 'Kerala, India'),
                       _Fact(label: 'Languages', value: 'Malayalam, English'),
                       _Fact(
                         label: 'Education',
