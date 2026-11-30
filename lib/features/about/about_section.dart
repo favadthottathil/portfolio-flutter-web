@@ -10,20 +10,21 @@ class AboutSection extends StatelessWidget {
   const AboutSection({super.key});
 
   static const _paragraphs = [
-    'I did not start in software. I trained as a land surveyor at Government ITI, Areekode, '
-        'then moved into code — a year as a trainee Flutter developer at Brototype in Calicut, '
-        'building real Dart projects under mentorship, turned that into a career. Counting that '
-        'year, I have been working in Flutter for 3.4+ years.',
+    'I did not start in software. I trained in land surveying at Government ITI, Areekode, '
+        'then moved into code — a year of training and internship at Brototype in Calicut, '
+        'building Android and iOS apps with Flutter and Dart, turned that into a career. I now '
+        'have nearly 3 years of experience building and releasing apps.',
     'From March 2024 to August 2026 at Promilo I worked on production mobile apps that real '
-        'businesses depend on — a B2B app with 100K+ downloads, plus CollegeLinkr and its Student '
-        'app, which I took from first design to both app stores in three months. Lead pipelines, '
-        'KYC and payments, release engineering. I care most about the parts that '
+        'businesses depend on — a business app with 100,000+ downloads, plus CollegeLinkr and its '
+        'Student app, which I launched on Android and iOS in three months. Lead pipelines, '
+        'payments, release engineering. I care most about the parts that '
         'are invisible when they work — session handling that does not drop users, architecture '
         'that survives the next feature, tests that catch the regression before QA does.',
     'I am based in Bengaluru, originally from the Malabar region of Kerala, and I work in '
-        'Malayalam and English. Right now I am building a two-app home-services platform as a '
-        'freelancer, and on the side I build open-source Flutter tooling and AI-powered apps with '
-        'Google Gemini. I am available to join immediately, with no notice period.',
+        'Malayalam and English. Most recently I built a two-app home-services platform as a '
+        'freelancer, released on 15 Nov 2026, and I also publish open-source Flutter tooling and '
+        'AI-powered apps with Google Gemini. I am pursuing a BCA (Online) at Yenepoya and am '
+        'available to join immediately.',
   ];
 
   @override
@@ -77,6 +78,10 @@ class AboutSection extends StatelessWidget {
                       _Fact(label: 'Based in', value: 'Bengaluru, India'),
                       _Fact(label: 'From', value: 'Kerala, India'),
                       _Fact(label: 'Languages', value: 'Malayalam, English'),
+                      _Fact(
+                        label: 'Education',
+                        value: 'BCA (Online), Yenepoya · 2029',
+                      ),
                       _Fact(label: 'Open to', value: 'Flutter roles'),
                       _Fact(label: 'Notice period', value: 'Immediate joiner'),
                     ],

@@ -56,7 +56,7 @@ class HeroSection extends StatelessWidget {
                   'Flutter Developer.',
                   'Android & iOS app builder.',
                   'Clean Architecture advocate.',
-                  'BLoC & MobX at scale.',
+                  'BLoC & Riverpod state management.',
                   'CI/CD and release owner.',
                 ],
                 style: GoogleFonts.outfit(
@@ -76,10 +76,10 @@ class HeroSection extends StatelessWidget {
                       ? constraints.maxWidth * 0.62
                       : constraints.maxWidth,
                   child: Text(
-                    '3.4+ years building Android and iOS apps that real people use every day — '
-                    'including Promilo (100K+ downloads, 4.7-star rating). In 3 months I took two new apps, '
-                    'CollegeLinkr and its Student companion, from first design to launch on the Play '
-                    'Store and App Store. I care about app quality and security, and I can join immediately.',
+                    'Nearly 3 years building and releasing Android and iOS apps — including Promilo '
+                    '(100,000+ downloads, 4.7-star rating on Google Play). I work mainly with Flutter, '
+                    'Dart, BLoC, Clean Architecture, REST APIs and Firebase, with experience in Razorpay '
+                    'payments, offline storage, automated testing and CI/CD. I can join immediately.',
                     style: TextStyle(
                       fontSize: isDesktop ? 18 : 15.5,
                       color: Colors.white.withValues(alpha: 0.62),
@@ -129,7 +129,7 @@ class HeroSection extends StatelessWidget {
 
             const StatStrip(
                   stats: [
-                    StatItem(value: '3.4+', label: 'Years in Flutter'),
+                    StatItem(value: '~3', label: 'Years of experience'),
                     StatItem(value: '100K+', label: 'Promilo downloads'),
                     StatItem(value: '33%', label: 'Smaller app size'),
                     StatItem(value: '2', label: 'Apps launched in 3 months'),

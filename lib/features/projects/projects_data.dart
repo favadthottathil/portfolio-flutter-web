@@ -3,22 +3,26 @@ import 'models/project.dart';
 const List<Project> projects = [
   Project(
     title: 'Navarasami Home Services',
-    subtitle: 'Two mobile apps · Freelance project · Aug 2026 – Present',
-    tag: 'In progress',
+    subtitle: 'Two mobile apps · Freelance project · Aug 2026 – Nov 2026',
+    tag: 'Released 15 Nov 2026',
     description:
-        'A home-services platform delivered as two Flutter apps: a Customer app for booking '
-        'services and a Service Adviser app for field staff. Designed for easy maintenance, with '
-        'secure sign-in and protected user data.',
+        'Two Flutter apps for a home services client, released 15 Nov 2026: a Customer app for '
+        'service booking and a Service Adviser app for field staff. Covers service booking, '
+        'quotations, complaint tracking, Razorpay payments, notifications, attendance check-in, '
+        'site visits, material requests and location tracking.',
     highlights: [
       'Customer app: service booking, quotations, Razorpay payments, complaint tracking, and notifications.',
       'Service Adviser app: attendance check-in, site visits, material requests, and location tracking for field staff.',
-      'Clean Architecture and BLoC across both apps.',
-      '160+ automated test files and an automatic release process (GitHub Actions, Fastlane) with signed builds and Firebase Crashlytics crash reporting.',
+      'Clean Architecture, BLoC, Dio, Retrofit, Hive, GetIt and Injectable across both apps.',
+      '160+ test files (unit, widget and integration) using Mockito and Mocktail.',
+      'GitHub Actions and Fastlane for signed releases, and Crashlytics for crash reporting.',
     ],
     techStack: [
       'Flutter',
       'BLoC',
       'Clean Architecture',
+      'Dio + Retrofit',
+      'Hive',
       'Razorpay',
       'GitHub Actions',
       'Fastlane',
@@ -28,19 +32,19 @@ const List<Project> projects = [
   Project(
     title: 'CollegeLinkr',
     subtitle: 'Agent app · Technical lead · iOS & Android · Jun – Aug 2026',
-    tag: 'Live on Play Store · 50+ downloads',
+    tag: 'Live on Play Store',
     description:
         'An app for education consultants to find, manage and track college-admission leads from '
-        'start to finish — browse the college directory, pick leads from a marketplace, submit and '
-        'track applications, handle commissions, manage a wallet, and complete KYC. I led the '
-        'technical planning from the ground up: ~55,000 lines of hand-written Dart across 8 feature '
-        'modules, backed by 34 automated test files and live crash monitoring.',
+        'start to finish. Built a lead marketplace with a wallet, Razorpay payments, bonus offers and a '
+        'college directory. Consultants can track applications and see commission and refund '
+        'countdowns. I led the technical planning, with 34 test files and live crash tracking in '
+        'Crashlytics.',
     highlights: [
       'Lead Marketplace with an in-app wallet, Razorpay online payments, and tiered bonus offers on recharges.',
       'College directory and application tracking with commission and refund countdowns, so consultants always know where each case stands.',
-      'Session security: one Dio interceptor injects JWTs and queues concurrent requests behind a single refresh call on 401, plus automatic logout after 15 minutes of inactivity.',
-      'KYC and payment hardening — certificate pinning, screenshot blocking (FLAG_SECURE) on payment and KYC screens, and obfuscated release builds.',
-      'FCM push notifications with deep links that open the right screen when tapped, plus in-app banners for important announcements.',
+      'JWT login, with a Dio interceptor that queues concurrent requests behind a single token refresh, and automatic logout after 15 minutes of inactivity.',
+      'Screenshot blocking on payment and ID verification screens.',
+      'Notification deep links that open the right screen when tapped, plus in-app announcements.',
     ],
     techStack: [
       'Flutter',
@@ -66,14 +70,12 @@ const List<Project> projects = [
     title: 'CollegeLinkr Student',
     subtitle: 'Admission app · Solo developer · iOS & Android · Jun – Aug 2026',
     description:
-        'Built entirely on my own: an app for students to discover colleges, apply for admission, '
-        'pay fees, and track their application status end to end. Feature-first BLoC architecture '
-        'across 6 modules.',
+        'Android and iOS app built independently, covering college search, applications, fee '
+        'payment and status tracking for 500+ students.',
     highlights: [
-      'Server-driven 6-step application form rendered from a backend JSON schema, so changes go live without an app update.',
-      'OTP login with JWT sessions and silent token refresh, keeping users signed in safely.',
-      'Razorpay fee payments confirmed by the server before an application is marked as paid.',
-      'Document upload, in-app PDF preview, and deep links that open the right screen after login via auth-gated go_router routing.',
+      'Server-driven 6-step application form, so changes need no app release.',
+      'OTP sign-in, document upload and PDF preview.',
+      'Post-login deep links and server-confirmed fee payments (Razorpay).',
     ],
     techStack: [
       'Flutter',
@@ -88,21 +90,21 @@ const List<Project> projects = [
     subtitle: 'B2B platform · Company project · Mar 2024 – Aug 2026',
     tag: 'Live on Play Store · 100K+ downloads · 4.7 rating',
     description:
-        'Promilo\'s busy B2B mobile app, with 100K+ downloads and a 4.7-star rating on the Play Store. '
-        'I maintained and improved it, owning multiple features end to end.',
+        'Business app with 100,000+ downloads and a 4.7-star rating on Google Play. Worked on order '
+        'forms, video meetings, notifications, offline data and app size.',
     highlights: [
-      'Flexible form system driven by server-side schemas, plus in-app video calling (VideoSDK) so users can meet and share details inside the app.',
-      'Made the app 33% smaller (45 MB → 30 MB) through app size optimization, including R8/ProGuard shrinking.',
-      'Automated testing suite (42+ test cases) that cut manual testing effort by 30%.',
-      'Push notifications and crash reporting, polished screens from design mockups, and releases to the Play Store and App Store.',
+      'API-based form system: form tables created in the business portal appear as orders in the app, plus one-to-one video meetings with VideoSDK.',
+      'App size cut from 45 MB to 30 MB (33%) with --split-debug-info and --obfuscate, App Bundle, ABI splits, WebP images and R8.',
+      '42+ Appium test cases that cut manual testing effort by 30%.',
+      'REST APIs and third-party SDKs via Dio and Retrofit, with Hive and SQLite for offline data; FCM push notifications and Crashlytics.',
     ],
     techStack: [
       'Flutter',
-      'MobX',
-      'Clean Architecture',
+      'Dio + Retrofit',
+      'Hive',
+      'SQLite',
       'VideoSDK',
       'Firebase',
-      'Razorpay',
     ],
     links: [
       ProjectLink(
@@ -225,16 +227,21 @@ const List<Project> projects = [
   ),
   Project(
     title: 'flutter_device_insights',
-    subtitle: 'Open-source Flutter plugin · Android & iOS',
+    subtitle: 'Published Flutter plugin · Android & iOS',
     description:
-        'A free, open-source Flutter plugin that lets apps read device details such as battery '
-        'level and phone model on Android and iOS, using native code through Platform Channels.',
+        'Published Flutter plugin that reads battery level and phone model via Platform Channels, '
+        'with Kotlin (Android) and Swift (iOS) code; tested on Android.',
     highlights: [
       'Native integration in Kotlin (Android) and Swift (iOS).',
       'Native code reaches Dart through Platform Channels.',
     ],
     techStack: ['Flutter', 'Dart', 'Kotlin', 'Swift', 'Platform Channels'],
     links: [
+      ProjectLink(
+        type: ProjectLinkType.package,
+        url: 'https://pub.dev/packages/flutter_device_insights',
+        tooltip: 'pub.dev package',
+      ),
       ProjectLink(
         type: ProjectLinkType.source,
         url: 'https://github.com/favadthottathil/flutter_device_insights',
